@@ -102,7 +102,7 @@ Five IBM predictors are mapped to Mexwell equivalents (see *Column Mapping* sect
 
 All figures are saved as high-resolution PNG images in the `images/` folder. These are directly reproduced from the analysis notebook.
 
-### `images/Figure4_1_EDA.png`
+![](images/Figure4_1_EDA.png)
 **Exploratory Data Analysis — Predictor Distributions by Attrition Status**
 
 Shows univariate distributions of the five key predictors (`OverTime`, `MonthlyIncome`, `JobSatisfaction`, `WorkLifeBalance`, `JobLevel`) stratified by attrition status (Yes vs. No). Used in the dissertation to establish baseline differences before statistical modelling.
@@ -111,7 +111,7 @@ Shows univariate distributions of the five key predictors (`OverTime`, `MonthlyI
 
 ---
 
-### `images/Figure4_2_Posteriors.png`
+![](images/Figure4_2_Posteriors.png)
 **Posterior Distributions — Bayesian Logistic Regression Coefficients**
 
 Displays the posterior marginal distributions for each of the five predictor coefficients, with shaded 94% highest density intervals (HDI). The posterior mean and credible interval for each predictor are reported in Table 4.1.
@@ -120,7 +120,7 @@ Displays the posterior marginal distributions for each of the five predictor coe
 
 ---
 
-### `images/Figure4_3_Traces.png`
+![](images/Figure4_3_Traces.png)
 **MCMC Trace Plots — Convergence Diagnostics**
 
 Time-series plots of MCMC samples for each parameter across multiple chains. Used to visually inspect convergence, mixing, and stationarity of the posterior samples.
@@ -134,7 +134,7 @@ Time-series plots of MCMC samples for each parameter across multiple chains. Use
 
 ---
 
-### `images/Figure4_4_Calibration.png`
+![](images/Figure4_4_Calibration.png)
 **Calibration Curve — Bayesian vs. Logistic Regression**
 
 Compares calibration of predicted probabilities between the Bayesian Logistic Regression model and a frequentist baseline Logistic Regression on test data. Perfectly calibrated predictions lie on the diagonal.
@@ -145,7 +145,7 @@ Compares calibration of predicted probabilities between the Bayesian Logistic Re
 
 ---
 
-### `images/Figure4_5_Forecast.png`
+![](images/Figure4_5_Forecast.png)
 **Demand Forecasting — Bayesian AR(1) vs ARIMA**
 
 Compares one-step-ahead point forecasts and 94% credible intervals from Bayesian AR(1) demand forecasting against ARIMA(1,0,1) baseline on test data. The shaded band shows the full Bayesian predictive distribution.
@@ -159,7 +159,7 @@ Compares one-step-ahead point forecasts and 94% credible intervals from Bayesian
 
 ---
 
-### `images/Figure4_6_Optimisation.png`
+![](images/Figure4_6_Optimisation.png)
 **Bayesian Optimisation — Labour Cost Reduction & Risk**
 
 Two-panel figure showing:
