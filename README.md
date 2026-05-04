@@ -1,7 +1,6 @@
 # Chapter 4 Analysis: Bayesian AI Framework for Predictive Workforce Optimisation
 
 **Author:** Oluwaseun Odeyemi  
-**Student ID:** R2404D17929201  
 **Programme:** MSc Data Science — UNICAF University / University of East London  
 **Module:** UEL-DS-7010 Data Science Dissertation  
 
