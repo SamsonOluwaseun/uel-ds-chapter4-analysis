@@ -1,0 +1,11 @@
+# Notebooks
+*.ipynb merge=union
+*.ipynb diff=ipynb
+
+# CSV files
+*.csv binary
+*.nc binary
+
+# Images
+*.png binary
+*.jpg binary
